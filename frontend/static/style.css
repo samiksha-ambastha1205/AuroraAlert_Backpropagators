@@ -1,0 +1,103 @@
+:root {
+    --primary: #05153b;
+    --secondary: #070423;
+    --highlight: #FDC05D;
+    --neutral: #D6D6D6;
+    --text: #FFFFFF;
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: flex-start;
+    background-color:#FFFFFF;
+    padding-top: 1rem;
+    border-bottom: 2px solid var(--highlight);
+    padding-left: 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    margin-top: 2rem;
+}
+
+.nav-item {
+    margin: 0 1rem;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-item:hover, .nav-item.active {
+    color: var(--highlight);
+}
+
+.card {
+    background-color: var(--secondary);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.risk-low {
+    background-color: var(--primary);
+    color: var(--text);
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.risk-medium {
+    background-color: var(--highlight);
+    color: var(--secondary);
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.risk-high {
+    background-color: var(--secondary);
+    color: var(--highlight);
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.footer {
+    background-color: var(--secondary);
+    color: var(--text);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.footer a {
+    color: var(--highlight);
+    text-decoration: none;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 10px var(--highlight), 0 0 20px var(--highlight); }
+    50% { text-shadow: 0 0 20px var(--highlight), 0 0 30px var(--highlight); }
+    100% { text-shadow: 0 0 10px var(--highlight), 0 0 20px var(--highlight); }
+}
+
+.title-animation {
+    font-size: 6rem;
+    color: var(--text);
+    text-align: center;
+    margin: 2rem 0;
+    animation: glow 2s infinite alternate;
+}

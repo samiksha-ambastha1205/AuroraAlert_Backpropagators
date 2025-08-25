@@ -1,0 +1,15 @@
+Solar Flare Prediction - Ensemble Model
+====================================
+
+Date Trained: 2025-08-24 10:54:40
+Best Ensemble: Stacking Ensemble
+Optimal Threshold: 0.4
+F1 Score: 0.8568
+Balanced Accuracy: 0.9048
+PR AUC: 0.8944
+Number of Features: 17
+
+Risk Levels:
+- Low Risk: Probability < 0.1 (A and B-class flares)
+- Medium Risk: 0.1 <= Probability < 0.3 (C-class flares)
+- High Risk: Probability >= 0.3 (M and X-class flares)

@@ -1,0 +1,44 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter/IPython checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/project settings
+.vscode/
+.idea/
+
+# Data files (ignore local CSVs, models, and media if not needed in repo)
+*.csv
+*.mp4
+
+# If you want to keep mails.csv but ignore others, whitelist it:
+!mails.csv
+
+# If you have large ML models
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.onnx
