@@ -1,4 +1,3 @@
-Here’s a cleaner, more natural **README.md** with minimal emojis and a more human tone:
 
 ---
 
